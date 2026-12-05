@@ -1,11 +1,21 @@
-== 地域与目标市场字典校验 ==
-JSON 文件: E:\AI接单\Clawhunt-2\delivery\work\2972\repo-staging\region_market_dict.json
-条目总数: 82
-[PASS] AC2: 每项含编码/名称/上级编码/英文名/排序值
-[PASS] AC2: 上级编码全部存在
-[PASS] AC1: 国内城市 40（期望 40）；海外区域 6（期望 6）；汇总项 2（期望 2）
-[PASS] AC3: 字典元数据与地址颗粒度说明均写明地址只记录到区县、不记录门牌
-[PASS] XLSX: openpyxl 打开成功，数据行 82，与 JSON 条目数 82 一致
-counts: {"domestic_cities": 40, "overseas_regions": 6, "summary_items": 2}
-RESULT: ALL PASS
+== 地域与目标市场字典校验 ==
+
+JSON 文件: .\region_market_dict.json
+
+条目总数: 82
+
+[PASS] AC2: 每项含编码/名称/上级编码/英文名/排序值
+
+[PASS] AC2: 上级编码全部存在
+
+[PASS] AC1: 国内城市 40（期望 40）；海外区域 6（期望 6）；汇总项 2（期望 2）
+
+[PASS] AC3: 字典元数据与地址颗粒度说明均写明地址只记录到区县、不记录门牌
+
+[PASS] XLSX: openpyxl 打开成功，数据行 82，与 JSON 条目数 82 一致
+
+counts: {"domestic_cities": 40, "overseas_regions": 6, "summary_items": 2}
+
+RESULT: ALL PASS
+
 exit_code=0

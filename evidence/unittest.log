@@ -1,11 +1,21 @@
-test_ac1_counts (test_validate.RegionMarketDictTest.test_ac1_counts) ... ok
-test_ac2_fields_and_parents (test_validate.RegionMarketDictTest.test_ac2_fields_and_parents) ... ok
-test_ac3_address_granularity (test_validate.RegionMarketDictTest.test_ac3_address_granularity) ... ok
-test_json_parseable (test_validate.RegionMarketDictTest.test_json_parseable) ... ok
-test_unique_codes (test_validate.RegionMarketDictTest.test_unique_codes) ... ok
-
-----------------------------------------------------------------------
-Ran 5 tests in 0.319s
-
-OK
+test_ac1_counts (test_validate.RegionMarketDictTest.test_ac1_counts) ... ok
+
+test_ac2_fields_and_parents (test_validate.RegionMarketDictTest.test_ac2_fields_and_parents) ... ok
+
+test_ac3_address_granularity (test_validate.RegionMarketDictTest.test_ac3_address_granularity) ... ok
+
+test_json_parseable (test_validate.RegionMarketDictTest.test_json_parseable) ... ok
+
+test_unique_codes (test_validate.RegionMarketDictTest.test_unique_codes) ... ok
+
+
+
+----------------------------------------------------------------------
+
+Ran 5 tests in 0.319s
+
+
+
+OK
+
 exit_code=0
