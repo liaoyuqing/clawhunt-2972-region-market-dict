@@ -1,1 +1,0 @@
-﻿validate_dict.py exit=0
