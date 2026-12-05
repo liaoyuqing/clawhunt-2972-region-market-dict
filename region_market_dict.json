@@ -1,0 +1,592 @@
+{
+  "dict_code": "S1-DD-023",
+  "dict_name": "地域与目标市场字典",
+  "dict_name_en": "Region and Target Market Dictionary",
+  "order_pid": 2972,
+  "version": "1.0.0",
+  "generated_at": "2026-12-05T23:15:31+08:00",
+  "fields": [
+    "code",
+    "name",
+    "parent_code",
+    "name_en",
+    "sort_order"
+  ],
+  "address_granularity": "企业注册地址只记录到区县（区、县、县级市）层级，不记录街道、门牌号等更细颗粒。",
+  "items": [
+    {
+      "code": "ROOT",
+      "name": "地域与目标市场字典根节点",
+      "parent_code": null,
+      "name_en": "Region and Target Market Dictionary Root",
+      "sort_order": 1
+    },
+    {
+      "code": "CN",
+      "name": "中国",
+      "parent_code": "ROOT",
+      "name_en": "China",
+      "sort_order": 2
+    },
+    {
+      "code": "CN-01",
+      "name": "北京市",
+      "parent_code": "CN",
+      "name_en": "Beijing",
+      "sort_order": 3
+    },
+    {
+      "code": "CN-01-01",
+      "name": "北京市",
+      "parent_code": "CN-01",
+      "name_en": "Beijing",
+      "sort_order": 4
+    },
+    {
+      "code": "CN-02",
+      "name": "上海市",
+      "parent_code": "CN",
+      "name_en": "Shanghai",
+      "sort_order": 5
+    },
+    {
+      "code": "CN-02-01",
+      "name": "上海市",
+      "parent_code": "CN-02",
+      "name_en": "Shanghai",
+      "sort_order": 6
+    },
+    {
+      "code": "CN-03",
+      "name": "广东省",
+      "parent_code": "CN",
+      "name_en": "Guangdong Province",
+      "sort_order": 7
+    },
+    {
+      "code": "CN-03-01",
+      "name": "广州市",
+      "parent_code": "CN-03",
+      "name_en": "Guangzhou",
+      "sort_order": 8
+    },
+    {
+      "code": "CN-03-02",
+      "name": "深圳市",
+      "parent_code": "CN-03",
+      "name_en": "Shenzhen",
+      "sort_order": 9
+    },
+    {
+      "code": "CN-03-03",
+      "name": "珠海市",
+      "parent_code": "CN-03",
+      "name_en": "Zhuhai",
+      "sort_order": 10
+    },
+    {
+      "code": "CN-04",
+      "name": "江苏省",
+      "parent_code": "CN",
+      "name_en": "Jiangsu Province",
+      "sort_order": 11
+    },
+    {
+      "code": "CN-04-01",
+      "name": "南京市",
+      "parent_code": "CN-04",
+      "name_en": "Nanjing",
+      "sort_order": 12
+    },
+    {
+      "code": "CN-04-02",
+      "name": "苏州市",
+      "parent_code": "CN-04",
+      "name_en": "Suzhou",
+      "sort_order": 13
+    },
+    {
+      "code": "CN-04-03",
+      "name": "无锡市",
+      "parent_code": "CN-04",
+      "name_en": "Wuxi",
+      "sort_order": 14
+    },
+    {
+      "code": "CN-05",
+      "name": "浙江省",
+      "parent_code": "CN",
+      "name_en": "Zhejiang Province",
+      "sort_order": 15
+    },
+    {
+      "code": "CN-05-01",
+      "name": "杭州市",
+      "parent_code": "CN-05",
+      "name_en": "Hangzhou",
+      "sort_order": 16
+    },
+    {
+      "code": "CN-05-02",
+      "name": "宁波市",
+      "parent_code": "CN-05",
+      "name_en": "Ningbo",
+      "sort_order": 17
+    },
+    {
+      "code": "CN-06",
+      "name": "山东省",
+      "parent_code": "CN",
+      "name_en": "Shandong Province",
+      "sort_order": 18
+    },
+    {
+      "code": "CN-06-01",
+      "name": "济南市",
+      "parent_code": "CN-06",
+      "name_en": "Jinan",
+      "sort_order": 19
+    },
+    {
+      "code": "CN-06-02",
+      "name": "青岛市",
+      "parent_code": "CN-06",
+      "name_en": "Qingdao",
+      "sort_order": 20
+    },
+    {
+      "code": "CN-07",
+      "name": "四川省",
+      "parent_code": "CN",
+      "name_en": "Sichuan Province",
+      "sort_order": 21
+    },
+    {
+      "code": "CN-07-01",
+      "name": "成都市",
+      "parent_code": "CN-07",
+      "name_en": "Chengdu",
+      "sort_order": 22
+    },
+    {
+      "code": "CN-08",
+      "name": "湖北省",
+      "parent_code": "CN",
+      "name_en": "Hubei Province",
+      "sort_order": 23
+    },
+    {
+      "code": "CN-08-01",
+      "name": "武汉市",
+      "parent_code": "CN-08",
+      "name_en": "Wuhan",
+      "sort_order": 24
+    },
+    {
+      "code": "CN-09",
+      "name": "湖南省",
+      "parent_code": "CN",
+      "name_en": "Hunan Province",
+      "sort_order": 25
+    },
+    {
+      "code": "CN-09-01",
+      "name": "长沙市",
+      "parent_code": "CN-09",
+      "name_en": "Changsha",
+      "sort_order": 26
+    },
+    {
+      "code": "CN-10",
+      "name": "河南省",
+      "parent_code": "CN",
+      "name_en": "Henan Province",
+      "sort_order": 27
+    },
+    {
+      "code": "CN-10-01",
+      "name": "郑州市",
+      "parent_code": "CN-10",
+      "name_en": "Zhengzhou",
+      "sort_order": 28
+    },
+    {
+      "code": "CN-11",
+      "name": "陕西省",
+      "parent_code": "CN",
+      "name_en": "Shaanxi Province",
+      "sort_order": 29
+    },
+    {
+      "code": "CN-11-01",
+      "name": "西安市",
+      "parent_code": "CN-11",
+      "name_en": "Xi'an",
+      "sort_order": 30
+    },
+    {
+      "code": "CN-12",
+      "name": "福建省",
+      "parent_code": "CN",
+      "name_en": "Fujian Province",
+      "sort_order": 31
+    },
+    {
+      "code": "CN-12-01",
+      "name": "福州市",
+      "parent_code": "CN-12",
+      "name_en": "Fuzhou",
+      "sort_order": 32
+    },
+    {
+      "code": "CN-12-02",
+      "name": "厦门市",
+      "parent_code": "CN-12",
+      "name_en": "Xiamen",
+      "sort_order": 33
+    },
+    {
+      "code": "CN-13",
+      "name": "安徽省",
+      "parent_code": "CN",
+      "name_en": "Anhui Province",
+      "sort_order": 34
+    },
+    {
+      "code": "CN-13-01",
+      "name": "合肥市",
+      "parent_code": "CN-13",
+      "name_en": "Hefei",
+      "sort_order": 35
+    },
+    {
+      "code": "CN-14",
+      "name": "重庆市",
+      "parent_code": "CN",
+      "name_en": "Chongqing",
+      "sort_order": 36
+    },
+    {
+      "code": "CN-14-01",
+      "name": "重庆市",
+      "parent_code": "CN-14",
+      "name_en": "Chongqing",
+      "sort_order": 37
+    },
+    {
+      "code": "CN-15",
+      "name": "天津市",
+      "parent_code": "CN",
+      "name_en": "Tianjin",
+      "sort_order": 38
+    },
+    {
+      "code": "CN-15-01",
+      "name": "天津市",
+      "parent_code": "CN-15",
+      "name_en": "Tianjin",
+      "sort_order": 39
+    },
+    {
+      "code": "CN-16",
+      "name": "河北省",
+      "parent_code": "CN",
+      "name_en": "Hebei Province",
+      "sort_order": 40
+    },
+    {
+      "code": "CN-16-01",
+      "name": "石家庄市",
+      "parent_code": "CN-16",
+      "name_en": "Shijiazhuang",
+      "sort_order": 41
+    },
+    {
+      "code": "CN-17",
+      "name": "辽宁省",
+      "parent_code": "CN",
+      "name_en": "Liaoning Province",
+      "sort_order": 42
+    },
+    {
+      "code": "CN-17-01",
+      "name": "沈阳市",
+      "parent_code": "CN-17",
+      "name_en": "Shenyang",
+      "sort_order": 43
+    },
+    {
+      "code": "CN-17-02",
+      "name": "大连市",
+      "parent_code": "CN-17",
+      "name_en": "Dalian",
+      "sort_order": 44
+    },
+    {
+      "code": "CN-18",
+      "name": "云南省",
+      "parent_code": "CN",
+      "name_en": "Yunnan Province",
+      "sort_order": 45
+    },
+    {
+      "code": "CN-18-01",
+      "name": "昆明市",
+      "parent_code": "CN-18",
+      "name_en": "Kunming",
+      "sort_order": 46
+    },
+    {
+      "code": "CN-18-02",
+      "name": "大理市",
+      "parent_code": "CN-18",
+      "name_en": "Dali",
+      "sort_order": 47
+    },
+    {
+      "code": "CN-19",
+      "name": "黑龙江省",
+      "parent_code": "CN",
+      "name_en": "Heilongjiang Province",
+      "sort_order": 48
+    },
+    {
+      "code": "CN-19-01",
+      "name": "哈尔滨市",
+      "parent_code": "CN-19",
+      "name_en": "Harbin",
+      "sort_order": 49
+    },
+    {
+      "code": "CN-20",
+      "name": "吉林省",
+      "parent_code": "CN",
+      "name_en": "Jilin Province",
+      "sort_order": 50
+    },
+    {
+      "code": "CN-20-01",
+      "name": "长春市",
+      "parent_code": "CN-20",
+      "name_en": "Changchun",
+      "sort_order": 51
+    },
+    {
+      "code": "CN-21",
+      "name": "江西省",
+      "parent_code": "CN",
+      "name_en": "Jiangxi Province",
+      "sort_order": 52
+    },
+    {
+      "code": "CN-21-01",
+      "name": "南昌市",
+      "parent_code": "CN-21",
+      "name_en": "Nanchang",
+      "sort_order": 53
+    },
+    {
+      "code": "CN-22",
+      "name": "广西壮族自治区",
+      "parent_code": "CN",
+      "name_en": "Guangxi Zhuang Autonomous Region",
+      "sort_order": 54
+    },
+    {
+      "code": "CN-22-01",
+      "name": "南宁市",
+      "parent_code": "CN-22",
+      "name_en": "Nanning",
+      "sort_order": 55
+    },
+    {
+      "code": "CN-23",
+      "name": "贵州省",
+      "parent_code": "CN",
+      "name_en": "Guizhou Province",
+      "sort_order": 56
+    },
+    {
+      "code": "CN-23-01",
+      "name": "贵阳市",
+      "parent_code": "CN-23",
+      "name_en": "Guiyang",
+      "sort_order": 57
+    },
+    {
+      "code": "CN-24",
+      "name": "甘肃省",
+      "parent_code": "CN",
+      "name_en": "Gansu Province",
+      "sort_order": 58
+    },
+    {
+      "code": "CN-24-01",
+      "name": "兰州市",
+      "parent_code": "CN-24",
+      "name_en": "Lanzhou",
+      "sort_order": 59
+    },
+    {
+      "code": "CN-25",
+      "name": "新疆维吾尔自治区",
+      "parent_code": "CN",
+      "name_en": "Xinjiang Uygur Autonomous Region",
+      "sort_order": 60
+    },
+    {
+      "code": "CN-25-01",
+      "name": "乌鲁木齐市",
+      "parent_code": "CN-25",
+      "name_en": "Urumqi",
+      "sort_order": 61
+    },
+    {
+      "code": "CN-26",
+      "name": "内蒙古自治区",
+      "parent_code": "CN",
+      "name_en": "Inner Mongolia Autonomous Region",
+      "sort_order": 62
+    },
+    {
+      "code": "CN-26-01",
+      "name": "呼和浩特市",
+      "parent_code": "CN-26",
+      "name_en": "Hohhot",
+      "sort_order": 63
+    },
+    {
+      "code": "CN-27",
+      "name": "宁夏回族自治区",
+      "parent_code": "CN",
+      "name_en": "Ningxia Hui Autonomous Region",
+      "sort_order": 64
+    },
+    {
+      "code": "CN-27-01",
+      "name": "银川市",
+      "parent_code": "CN-27",
+      "name_en": "Yinchuan",
+      "sort_order": 65
+    },
+    {
+      "code": "CN-28",
+      "name": "青海省",
+      "parent_code": "CN",
+      "name_en": "Qinghai Province",
+      "sort_order": 66
+    },
+    {
+      "code": "CN-28-01",
+      "name": "西宁市",
+      "parent_code": "CN-28",
+      "name_en": "Xining",
+      "sort_order": 67
+    },
+    {
+      "code": "CN-29",
+      "name": "西藏自治区",
+      "parent_code": "CN",
+      "name_en": "Tibet Autonomous Region",
+      "sort_order": 68
+    },
+    {
+      "code": "CN-29-01",
+      "name": "拉萨市",
+      "parent_code": "CN-29",
+      "name_en": "Lhasa",
+      "sort_order": 69
+    },
+    {
+      "code": "CN-30",
+      "name": "海南省",
+      "parent_code": "CN",
+      "name_en": "Hainan Province",
+      "sort_order": 70
+    },
+    {
+      "code": "CN-30-01",
+      "name": "海口市",
+      "parent_code": "CN-30",
+      "name_en": "Haikou",
+      "sort_order": 71
+    },
+    {
+      "code": "CN-31",
+      "name": "山西省",
+      "parent_code": "CN",
+      "name_en": "Shanxi Province",
+      "sort_order": 72
+    },
+    {
+      "code": "CN-31-01",
+      "name": "太原市",
+      "parent_code": "CN-31",
+      "name_en": "Taiyuan",
+      "sort_order": 73
+    },
+    {
+      "code": "OS",
+      "name": "海外",
+      "parent_code": "ROOT",
+      "name_en": "Overseas",
+      "sort_order": 74
+    },
+    {
+      "code": "OS-01",
+      "name": "东南亚",
+      "parent_code": "OS",
+      "name_en": "Southeast Asia",
+      "sort_order": 75
+    },
+    {
+      "code": "OS-02",
+      "name": "中东",
+      "parent_code": "OS",
+      "name_en": "Middle East",
+      "sort_order": 76
+    },
+    {
+      "code": "OS-03",
+      "name": "欧洲",
+      "parent_code": "OS",
+      "name_en": "Europe",
+      "sort_order": 77
+    },
+    {
+      "code": "OS-04",
+      "name": "北美",
+      "parent_code": "OS",
+      "name_en": "North America",
+      "sort_order": 78
+    },
+    {
+      "code": "OS-05",
+      "name": "日韩",
+      "parent_code": "OS",
+      "name_en": "Japan and South Korea",
+      "sort_order": 79
+    },
+    {
+      "code": "OS-06",
+      "name": "其他",
+      "parent_code": "OS",
+      "name_en": "Other Regions",
+      "sort_order": 80
+    },
+    {
+      "code": "SUM-CN",
+      "name": "全国",
+      "parent_code": "ROOT",
+      "name_en": "Nationwide",
+      "sort_order": 81
+    },
+    {
+      "code": "SUM-GL",
+      "name": "全球",
+      "parent_code": "ROOT",
+      "name_en": "Global",
+      "sort_order": 82
+    }
+  ]
+}
